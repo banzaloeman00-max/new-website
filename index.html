@@ -1,322 +1,94 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My New Website | Welcome</title>
-
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            scroll-behavior: smooth;
-        }
-
-        body {
-            font-family: Arial, sans-serif;
-            color: #263746;
-            background: #ffffff;
-        }
-
-        /* NAVIGATION */
-        .navbar {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 20px 8%;
-            background: white;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
-        }
-
-        .logo {
-            color: #174b70;
-            font-size: 25px;
-            font-weight: bold;
-        }
-
-        .navbar ul {
-            display: flex;
-            list-style: none;
-            gap: 25px;
-        }
-
-        .navbar a {
-            text-decoration: none;
-            color: #263746;
-            font-weight: bold;
-        }
-
-        .navbar a:hover {
-            color: #3688b8;
-        }
-
-        /* HERO */
-        .hero {
-            min-height: 520px;
-            background: linear-gradient(
-                rgba(13, 48, 73, 0.65),
-                rgba(13, 48, 73, 0.65)
-            ), url('https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?w=1600');
-            background-size: cover;
-            background-position: center;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
-            color: white;
-            padding: 40px 20px;
-        }
-
-        .hero h1 {
-            font-size: 48px;
-            margin-bottom: 20px;
-        }
-
-        .hero p {
-            font-size: 19px;
-            line-height: 1.6;
-            max-width: 650px;
-            margin: auto;
-        }
-
-        .hero-button {
-            display: inline-block;
-            margin-top: 25px;
-            padding: 14px 30px;
-            background: #ffffff;
-            color: #174b70;
-            text-decoration: none;
-            border-radius: 5px;
-            font-weight: bold;
-        }
-
-        /* SECTIONS */
-        section:not(.hero) {
-            padding: 75px 8%;
-            text-align: center;
-        }
-
-        .section-title {
-            font-size: 32px;
-            color: #174b70;
-            margin-bottom: 20px;
-        }
-
-        .section-text {
-            max-width: 750px;
-            margin: auto;
-            line-height: 1.8;
-            color: #596a76;
-        }
-
-        /* ABOUT */
-        .about {
-            background: #f4f8fb;
-        }
-
-        /* AMENITIES */
-        .amenities-container {
-            display: flex;
-            justify-content: center;
-            flex-wrap: wrap;
-            gap: 25px;
-            margin-top: 35px;
-        }
-
-        .amenity-card {
-            background: #f4f8fb;
-            padding: 30px;
-            border-radius: 10px;
-            width: 250px;
-        }
-
-        .amenity-card h3 {
-            color: #174b70;
-            margin-bottom: 12px;
-        }
-
-        .amenity-card p {
-            color: #596a76;
-            line-height: 1.6;
-        }
-
-        /* GALLERY */
-        .gallery {
-            background: #f4f8fb;
-        }
-
-        .gallery-container {
-            display: flex;
-            justify-content: center;
-            flex-wrap: wrap;
-            gap: 20px;
-            margin-top: 30px;
-        }
-
-        .gallery-container img {
-            width: 300px;
-            height: 200px;
-            object-fit: cover;
-            border-radius: 10px;
-        }
-
-        /* CONTACT */
-        .contact p {
-            margin: 12px 0;
-            color: #596a76;
-        }
-
-        .contact-button {
-            display: inline-block;
-            margin-top: 20px;
-            padding: 13px 28px;
-            background: #174b70;
-            color: white;
-            text-decoration: none;
-            border-radius: 5px;
-        }
-
-        /* FOOTER */
-        footer {
-            background: #123b59;
-            color: white;
-            text-align: center;
-            padding: 25px;
-        }
-
-        /* MOBILE */
-        @media (max-width: 700px) {
-            .navbar {
-                flex-direction: column;
-                gap: 18px;
-            }
-
-            .navbar ul {
-                flex-wrap: wrap;
-                justify-content: center;
-                gap: 15px;
-            }
-
-            .hero h1 {
-                font-size: 34px;
-            }
-
-            .hero p {
-                font-size: 16px;
-            }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KampOn ni Konsolasyon | Camping Registration</title>
+<style>
+:root{--forest:#254b36;--green:#557b52;--sage:#e3ebdc;--cream:#f8f6ef;--ink:#26352b;--muted:#68766b;--line:#dfe5d9}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,Helvetica,sans-serif}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}
+header{position:sticky;top:0;z-index:10;background:#f8f6eff2;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{max-width:1160px;margin:auto;padding:15px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font: bold 21px Georgia,serif;color:var(--forest)}.brand small{display:block;font:10px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;color:var(--green);margin-top:4px}
+nav{display:flex;gap:19px;font-size:14px;color:#46594b}nav a:hover{color:var(--green)}.nav-cta,.btn{display:inline-block;background:var(--forest);color:#fff;padding:12px 17px;border-radius:5px;font-weight:bold}
+.hero{min-height:570px;display:flex;align-items:center;background:linear-gradient(90deg,#173b2ddd,#173b2d55),url('https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1900&q=85') center/cover}
+.hero-inner{max-width:1160px;width:100%;margin:auto;padding:80px 22px;color:#fff}.eyebrow{text-transform:uppercase;letter-spacing:3px;font-size:12px;font-weight:bold;color:#d8e7d0}.hero h1{font:clamp(42px,7vw,74px)/1.04 Georgia,serif;max-width:720px;margin:18px 0}.hero p{font-size:17px;line-height:1.8;max-width:610px;color:#eef4eb}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.btn-light{background:#f8f6ef;color:var(--forest)}.btn-outline{background:transparent;border:1px solid #fff}
+.wrap{max-width:1160px;margin:auto;padding:78px 22px}.heading{text-align:center;max-width:720px;margin:0 auto 36px}.heading .eyebrow{color:var(--green)}h2{font:clamp(30px,4vw,42px) Georgia,serif;color:var(--forest);margin:12px 0}.heading p,.about p{color:var(--muted);line-height:1.8}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:center}.about img{width:100%;height:380px;object-fit:cover;border-radius:8px}.about p{line-height:1.85}
+.activities{background:#f0eee5}.activity-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.activity{background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden}.activity img{display:block;width:100%;height:190px;object-fit:cover}.activity div{padding:19px}.activity h3{font:22px Georgia,serif;color:var(--forest);margin:0 0 9px}.activity p{font-size:14px;line-height:1.65;color:var(--muted);margin:0}
+.stays{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.stay{background:#fff;border:1px solid var(--line);border-radius:8px;padding:22px}.stay strong{display:block;color:var(--forest);font:21px Georgia,serif;margin-bottom:8px}.stay p{color:var(--muted);font-size:14px;line-height:1.6;margin:0}
+.packages{background:var(--sage)}.package-box{max-width:760px;margin:auto;background:#fff;padding:28px;border-radius:8px;text-align:center}.package-box p{color:var(--muted);line-height:1.7}
+.registration{background:#f0eee5}.form-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:30px;align-items:start}.intro{background:var(--forest);color:#fff;padding:28px;border-radius:8px}.intro h2{color:#fff}.intro p{line-height:1.75;color:#e3ecdf}.intro a{color:#fff;text-decoration:underline}
+form{background:#fff;padding:28px;border:1px solid var(--line);border-radius:8px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.field{margin-bottom:14px}.field.full{grid-column:1/-1}.field label{display:block;font-size:13px;font-weight:bold;color:var(--forest);margin-bottom:7px}.field input,.field select,.field textarea{width:100%;padding:13px;border:1px solid #d7dfd3;border-radius:5px;background:#fcfdfb}.field textarea{min-height:90px;resize:vertical}.check-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.check-grid label{font-size:14px;color:#536354;display:flex;gap:8px;align-items:center}.check-grid input{accent-color:var(--forest)}.submit{width:100%;padding:15px;background:var(--forest);color:white;border:0;border-radius:5px;font-weight:bold;cursor:pointer}.note{font-size:12px;color:#778277;line-height:1.6;margin-bottom:0}
+.contact{background:var(--forest);color:white}.contact h2{color:#fff}.contact .heading p{color:#e1eadd}.contact-row{display:flex;justify-content:center;gap:18px;flex-wrap:wrap}.contact-item{border:1px solid #ffffff55;border-radius:6px;padding:20px 25px;text-align:center}.contact-item small{display:block;color:#d9e6d6;letter-spacing:2px;text-transform:uppercase;margin-bottom:8px}.contact-item a{font-weight:bold}
+footer{text-align:center;padding:24px;background:#183927;color:#dfe8dc;font-size:13px}
+@media(max-width:800px){.nav{flex-wrap:wrap}.nav nav{order:3;width:100%;overflow:auto;padding:5px 0}.about-grid,.form-layout{grid-template-columns:1fr}.activity-grid,.stays{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.activity-grid,.stays{grid-template-columns:1fr}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.wrap{padding:58px 17px}.hero-inner{padding:62px 20px}form{padding:20px}}
+</style>
 </head>
-
 <body>
-
-    <!-- NAVIGATION BAR -->
-    <header>
-        <nav class="navbar">
-            <h2 class="logo">My New Website</h2>
-
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#amenities">Amenities</a></li>
-                <li><a href="#gallery">Gallery</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <!-- MAIN BANNER -->
-    <section class="hero" id="home">
-        <div>
-            <h1>Welcome to Our Community</h1>
-            <p>
-                Discover a peaceful and welcoming place
-                where comfort, convenience, and community
-                come together.
-            </p>
-            <a href="#about" class="hero-button">Learn More</a>
-        </div>
-    </section>
-
-    <!-- ABOUT -->
-    <section class="about" id="about">
-        <h2 class="section-title">About Our Community</h2>
-
-        <p class="section-text">
-            Welcome to our community! We are dedicated to
-            providing a friendly, comfortable, and welcoming
-            environment for everyone. Explore our website
-            and discover what makes our community special.
-        </p>
-    </section>
-
-    <!-- AMENITIES -->
-    <section id="amenities">
-        <h2 class="section-title">Our Amenities</h2>
-
-        <p class="section-text">
-            Enjoy convenient features designed to make
-            everyday living more comfortable.
-        </p>
-
-        <div class="amenities-container">
-
-            <div class="amenity-card">
-                <h3>Peaceful Environment</h3>
-                <p>A relaxing and welcoming community.</p>
-            </div>
-
-            <div class="amenity-card">
-                <h3>Community Spaces</h3>
-                <p>Places where residents can connect.</p>
-            </div>
-
-            <div class="amenity-card">
-                <h3>Convenient Location</h3>
-                <p>Easy access to nearby essentials.</p>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- GALLERY -->
-    <section class="gallery" id="gallery">
-        <h2 class="section-title">Our Gallery</h2>
-
-        <p class="section-text">
-            Take a look at our community.
-        </p>
-
-        <div class="gallery-container">
-            <img src="https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?w=600" alt="Community view">
-
-            <img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?w=600" alt="Beautiful home">
-
-            <img src="https://images.unsplash.com/photo-1449844908441-8829872d2607?w=600" alt="Neighborhood">
-        </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section class="contact" id="contact">
-        <h2 class="section-title">Contact Us</h2>
-
-        <p>Have questions? We would love to hear from you!</p>
-
-        <p>Email: your-email@example.com</p>
-
-        <p>Phone: Your Contact Number</p>
-
-        <a href="mailto:your-email@example.com" class="contact-button">
-            Get in Touch
-        </a>
-    </section>
-
-    <!-- FOOTER -->
-    <footer>
-        <p>© 2026 My New Website. All Rights Reserved.</p>
-    </footer>
-
+<header><div class="nav">
+<a class="brand" href="#home">KampOn ni Konsolasyon<small>Mt. Batulao · Nasugbu, Batangas</small></a>
+<nav><a href="#home">Home</a><a href="#about">About</a><a href="#activities">Activities</a><a href="#stays">Amenities</a><a href="#registration">Registration</a><a href="#contact">Contact</a></nav>
+<a class="nav-cta" href="#registration">Register Now</a>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="hero-inner"><div class="eyebrow">Nature · Adventure · Relaxation</div><h1>Find Your Outdoor Escape</h1><p>Experience the beauty of Mt. Batulao at KampOn ni Konsolasyon. Enjoy outdoor adventures, mountain surroundings, and a relaxing camping getaway with family and friends.</p><div class="hero-actions"><a class="btn btn-light" href="#registration">Plan Your Visit</a><a class="btn btn-outline" href="#about">Discover KampOn</a></div></div></section>
+<section class="wrap about" id="about"><div class="about-grid"><img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1000&q=85" alt="Mountain landscape"><div><div class="eyebrow">About the destination</div><h2>Welcome to KampOn ni Konsolasyon</h2><p>Located in Mt. Batulao, Nasugbu, Batangas, KampOn ni Konsolasyon offers an outdoor getaway where adventure and relaxation come together.</p><p>From exploring scenic trails and enjoying horseback riding to trying kayaking, fishing, biking, and ziplining, campers are given various opportunities to experience the outdoors.</p><p>Beyond these activities, the destination includes mountain-view cabins, camping grounds, picnic areas, bonfire spaces, and scenic viewing decks for visitors seeking comfort and leisure. Whether staying for a short weekend or an extended retreat, guests can ask about camping packages, meals, and accommodations suited to individuals and groups.</p><p>More than simply providing a place to camp, KampOn ni Konsolasyon encourages visitors to appreciate the environment and create lasting memories surrounded by nature.</p></div></div></section>
+<section class="activities" id="activities"><div class="wrap"><div class="heading"><div class="eyebrow">Explore the outdoors</div><h2>Our Camping Activities</h2><p>These are the six activities featured at KampOn ni Konsolasyon.</p></div>
+<div class="activity-grid">
+<article class="activity"><img src="https://images.unsplash.com/photo-1544191696-15693072e0b4?auto=format&fit=crop&w=850&q=85" alt="Cycling on a scenic trail"><div><h3>Cycling or Biking</h3><p>A scenic activity that involves riding a bicycle along designated trails while relishing the scenery throughout the exploration.</p></div></article>
+<article class="activity"><img src="https://images.unsplash.com/photo-1534307671919-4d8b6f3f4c6a?auto=format&fit=crop&w=850&q=85" alt="Horseback riding"><div><h3>Horseback Riding</h3><p>An exceptional activity which enables campers to ride horses in a scenic area while being supervised by a coordinator.</p></div></article>
+<article class="activity"><img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=850&q=85" alt="Fishing by water"><div><h3>Fishing</h3><p>A relaxing activity wherein campers may capture fishes in ponds, rivers, or lakes by using proper fishing equipment.</p></div></article>
+<article class="activity"><img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=850&q=85" alt="Kayaking on water"><div><h3>Kayaking or Boating</h3><p>A water activity that involves kayak or boat paddling, allowing campers to witness the wonders of nature.</p></div></article>
+<article class="activity"><img src="https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=850&q=85" alt="Hiking mountain trail"><div><h3>Hiking or Trekking</h3><p>A leisure adventure of walking on trails or climbing on mountains while appreciating the nature itself.</p></div></article>
+<article class="activity"><img src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=850&q=85" alt="Zipline adventure"><div><h3>Ziplining</h3><p>An exciting aerial activity where campers glide along an elevated cable from one place to another, offering a breathtaking view from above.</p></div></article>
+</div></div></section>
+<section class="wrap" id="stays"><div class="heading"><div class="eyebrow">Comfort in nature</div><h2>Stay & Amenities</h2><p>Explore the accommodation and shared spaces available at the destination.</p></div><div class="stays">
+<div class="stay"><strong>Mountain-View Cabins</strong><p>Cabin accommodation surrounded by mountain scenery.</p></div>
+<div class="stay"><strong>Camping Grounds</strong><p>Outdoor spaces for guests who want a camping experience.</p></div>
+<div class="stay"><strong>Picnic & Bonfire Spaces</strong><p>Areas for meals, gatherings, and spending time together.</p></div>
+<div class="stay"><strong>Scenic Viewing Decks</strong><p>Places to enjoy and appreciate the surrounding views.</p></div>
+<div class="stay"><strong>Hammock Rest Area</strong><p>A space to rest and relax during your visit.</p></div>
+<div class="stay"><strong>Comfort & Guest Facilities</strong><p>Ask the camp about available facilities and rentals before your visit.</p></div>
+</div></section>
+<section class="packages"><div class="wrap"><div class="heading"><div class="eyebrow">Make a plan</div><h2>Camping Packages</h2><p>Ask about available options for weekend visits or extended stays.</p></div><div class="package-box"><h3>Packages, Meals & Accommodation</h3><p>Guests may inquire about camping packages, affordable meals, and accommodation options for individuals and groups. Rates, inclusions, and availability should be confirmed directly with the camp.</p><a class="btn" href="#registration">Inquire Now</a></div></div></section>
+<section class="registration"><div class="wrap"><div class="heading"><div class="eyebrow">Start planning your visit</div><h2>Camping Registration</h2><p>Complete the form to send your visit inquiry to KampOn ni Konsolasyon.</p></div><div class="form-layout">
+<aside class="intro"><div class="eyebrow">Visitor information</div><h2>Ready for an adventure?</h2><p>Tell us when you plan to arrive, how many guests are coming, and which activities interest your group.</p><p><b>Location</b><br>Mt. Batulao, Nasugbu, Batangas</p><p><b>Email</b><br><a href="mailto:darljbmrsgn@gmail.com">darljbmrsgn@gmail.com</a></p><p><b>Contact</b><br><a href="tel:09241293431">09241293431</a></p></aside>
+<form id="registrationForm"><div class="form-grid">
+<div class="field"><label for="fullname">Full Name *</label><input id="fullname" name="Full Name" required></div>
+<div class="field"><label for="email">Email Address *</label><input id="email" name="Email Address" type="email" required></div>
+<div class="field"><label for="phone">Contact Number *</label><input id="phone" name="Contact Number" type="tel" required></div>
+<div class="field"><label for="guests">Number of Guests *</label><input id="guests" name="Number of Guests" type="number" min="1" required></div>
+<div class="field"><label for="arrival">Arrival Date *</label><input id="arrival" name="Arrival Date" type="date" required></div>
+<div class="field"><label for="departure">Departure Date *</label><input id="departure" name="Departure Date" type="date" required></div>
+<div class="field full"><label for="accommodation">Preferred Accommodation *</label><select id="accommodation" name="Preferred Accommodation" required><option value="">Choose one</option><option>Mountain-View Cabin</option><option>Camping Grounds</option><option>Picnic / Day Visit</option><option>Need more information</option></select></div>
+<div class="field full"><label>Activities of Interest</label><div class="check-grid">
+<label><input type="checkbox" name="Activities" value="Cycling or Biking"> Cycling or Biking</label>
+<label><input type="checkbox" name="Activities" value="Horseback Riding"> Horseback Riding</label>
+<label><input type="checkbox" name="Activities" value="Fishing"> Fishing</label>
+<label><input type="checkbox" name="Activities" value="Kayaking or Boating"> Kayaking or Boating</label>
+<label><input type="checkbox" name="Activities" value="Hiking or Trekking"> Hiking or Trekking</label>
+<label><input type="checkbox" name="Activities" value="Ziplining"> Ziplining</label>
+</div></div>
+<div class="field full"><label for="message">Additional Questions or Requests</label><textarea id="message" name="Additional Questions or Requests" placeholder="Write your questions or requests here..."></textarea></div>
+</div><button class="submit" type="submit">Send Registration Inquiry</button><p class="note">This form prepares an email inquiry; it does not automatically save or confirm a reservation. Your booking is confirmed only after the camp responds.</p></form>
+</div></div></section>
+<section class="contact"><div class="wrap"><div class="heading"><div class="eyebrow">Get in touch</div><h2>Contact Us</h2><p>For questions about dates, packages, rates, and availability, contact KampOn ni Konsolasyon.</p></div><div class="contact-row"><div class="contact-item"><small>Email</small><a href="mailto:darljbmrsgn@gmail.com">darljbmrsgn@gmail.com</a></div><div class="contact-item"><small>Phone</small><a href="tel:09241293431">09241293431</a></div></div></div></section>
+</main><footer>© 2026 KampOn ni Konsolasyon · Mt. Batulao, Nasugbu, Batangas</footer>
+<script>
+const arrival=document.getElementById('arrival'),departure=document.getElementById('departure');
+const now=new Date(),today=new Date(now-now.getTimezoneOffset()*60000).toISOString().slice(0,10);
+arrival.min=today;departure.min=today;
+arrival.addEventListener('change',()=>{departure.min=arrival.value||today;if(departure.value&&departure.value<arrival.value)departure.value='';});
+document.getElementById('registrationForm').addEventListener('submit',function(e){
+ e.preventDefault();if(departure.value<arrival.value){alert('Departure date must be on or after arrival date.');return;}
+ const fd=new FormData(this),activities=fd.getAll('Activities');
+ let details=[];for(const [k,v] of fd.entries()){if(k!=='Activities'&&v)details.push(k+': '+v);}
+ details.push('Activities: '+(activities.length?activities.join(', '):'Not selected'));
+ const subject='Camping Registration Inquiry - KampOn ni Konsolasyon';
+ const body='Hello KampOn ni Konsolasyon,%0D%0A%0D%0AI would like to inquire about a camping visit.%0D%0A%0D%0A'+encodeURIComponent(details.join('\n'))+'%0D%0A%0D%0APlease let me know the availability, package details, and rates. Thank you.';
+ window.location.href='mailto:darljbmrsgn@gmail.com?subject='+encodeURIComponent(subject)+'&body='+body;
+});
+</script>
 </body>
 </html>
